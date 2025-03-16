@@ -1,0 +1,1 @@
+At the point of writing, the only piece of jewelry that exist is the ring
